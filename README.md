@@ -41,8 +41,3 @@ The dashboard provides an interactive view of revenue, orders, customers, produc
 - United Kingdom was the highest-performing market.
 - Revenue peaked in March 2011.
 
-## Files
-
-- Retail_Sales_Dashboard.pbix
-- Dashboard screenshots Power-BI-retail-sales-dashboard
-Interactive Power BI dashboard analysing retail sales performance, revenue trends, products, customers, and countries
